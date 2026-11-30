@@ -14,35 +14,56 @@
 
 > 啟航
 
-查拉圖斯特拉如是說〈日出〉
-Richard Strauss: Also Sprach Zarathustra, Op. 30, I. Sonnenaufgang
+**查拉圖斯特拉如是說〈日出〉**     
+Richard Strauss: Also Sprach Zarathustra, Op. 30, I. Sonnenaufgang      
 
 > 第 1 次任務    
-> 雄姿英發    
-奧林匹克：百年慶典
+> 雄姿英發     
+
+**奧林匹克：百年慶典**    
 The Olympics: A Centennial Celebration (arr. John Moss)        
 
-第 1 次任務
-清水大輔：ミュージック・アドヴェンチャー
-清水大輔：音樂的冒險
+> 第 12 次任務    
+> 冒險來自：＿＿＿＿    
 
-John Mackey: Sheltering Sky
-約翰·麥基：庇護的天空
+**音樂的冒險**      
+清水大輔：ミュージック・アドヴェンチャー      
 
-Andrew Lloyd Webber: Selections from The Phantom of the Opera (arr. Johan de Meji)
-安德魯·洛伊·韋伯：《歌劇魅影》選粹（編曲：約翰·德·梅）
+> 第 16 次任務    
+> Icarus    
 
-Edward Gregson: The Kings Go Forth, III. The State
-愛德華·葛瑞森：《列王出陣》，第三樂章〈國家〉
+**庇護的天空**     
+John Mackey: Sheltering Sky       
 
-Rossano Galante: Cry of the Last Unicorn
-羅薩諾·加蘭特：最後一隻獨角獸的眼淚
+> 第 3 次任務    
+> 雄劇一方
 
-Óscar Navarro: Expedition
-奧斯卡·納瓦羅：遠征
+**《歌劇魅影》選粹**
+Andrew Lloyd Webber: Selections from The Phantom of the Opera (arr. Johan de Meji)      
 
-Edward Elgar: Pomp and Circumstance March No. 1, Op. 39
-愛德華·艾爾加：《威風凜凜進行曲》第一號，作品 39
+> 第 13 次任務     
+> Where words fail,    
 
+**列王出陣〈國家〉**
+Edward Gregson: The Kings Go Forth, III. The State      
+    
 
-### 
+> 第 9 次任務     
+> Once upon a time     
+
+**最後一隻獨角獸的眼淚**   
+Rossano Galante: Cry of the Last Unicorn          
+
+> 第 14 次任務｜任務中斷     
+> 逐     
+
+**遠征**      
+Óscar Navarro: Expedition   
+
+> 第 14 次任務｜任務中斷     
+> 逐
+
+**威風凜凜進行曲**      
+Edward Elgar: Pomp and Circumstance March No. 1, Op. 39          
+
+### 前導行動
